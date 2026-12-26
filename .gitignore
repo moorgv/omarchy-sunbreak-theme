@@ -1,0 +1,14 @@
+# Secrets
+.env*
+!.env.example
+*.pem
+*.key
+
+# Local and generated files
+*.log
+*.tmp
+.DS_Store
+.cache/
+.vscode/
+.idea/
+scratch/
