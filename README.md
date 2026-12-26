@@ -4,11 +4,21 @@ A dark theme for [Omarchy](https://omarchy.org/) in storm grey and fog: graphite
 
 ![Sunbreak preview](preview.png)
 
+## Install
+
+```bash
+omarchy theme install https://github.com/moorgv/omarchy-sunbreak-theme
+```
+
+One command gives you colors in every app, gradient window borders, bar, menus, lock screen, wallpapers and intros. Made for Omarchy 4.6 and later. Change background with `Super + Ctrl + W`.
+
+Want rounded corners, blur and see-through windows too? See [window effects](#optional-window-effects).
+
+## Wallpaper intros
+
 ![The four wallpaper intros, one after the other](intros.webp)
 
-*The wallpaper intros: each one plays at login or when you change background, then rests on the still image.*
-
-Made for Omarchy 4.6 and later.
+*Each intro plays at login or when you change background, then rests on the still image.*
 
 ## Colors
 
@@ -37,7 +47,7 @@ All are 5120×2880 WebP. They were generated with Grok at 1280×720, upscaled 4�
 | `3-black-shore` | Sea stacks off a black beach, with a thin line of warm light |
 | `4-rust-birch` | Rust-red birches in front of misty ridges |
 
-## Intros
+### How the intros work
 
 Each wallpaper has a 5.5-second intro that plays when you log in, change background or switch to the theme. The scene starts grey and covered in fog, the fog drifts away between the trees and ridges, and the sun breaks through. All motion slows to a stop on the still image, so nothing keeps running afterwards.
 
@@ -49,15 +59,7 @@ The intros are 3840×2160 at 60 fps (H.264), in `backgrounds/intros/`. They are 
 - `shell.toml`: the bar, menus, notifications and lock screen, in smoked graphite. It replaces the generated file, so change its colors together with `colors.toml`.
 - `hyprland.lua`: borders, gaps, rounding, shadows, blur, see-through unfocused windows and a sliding workspace animation. Optional, see below.
 
-## Installation
-
-```bash
-omarchy theme install https://github.com/moorgv/omarchy-sunbreak-theme
-```
-
-That gives you the full theme: colors in every app, gradient window borders, bar, menus, lock screen, wallpapers and intros.
-
-### Optional: window effects
+## Optional: window effects
 
 For safety, Omarchy never loads `*.lua` files from an installed theme, since they run as code when you log in. `hyprland.lua` is therefore left out, and your own gaps, corners and blur stay as they are. It adds:
 
@@ -73,8 +75,6 @@ git clone https://github.com/moorgv/omarchy-sunbreak-theme ~/Projects/omarchy-su
 ln -sT ~/Projects/omarchy-sunbreak-theme ~/.config/omarchy/themes/sunbreak
 omarchy theme set sunbreak
 ```
-
-Change background with `Super + Ctrl + W` or `omarchy theme bg next`.
 
 ## License
 
