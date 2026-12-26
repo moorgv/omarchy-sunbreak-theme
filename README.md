@@ -75,3 +75,7 @@ omarchy theme set sunbreak
 ```
 
 Change background with `Super + Ctrl + W` or `omarchy theme bg next`.
+
+## License
+
+[MIT](LICENSE)
